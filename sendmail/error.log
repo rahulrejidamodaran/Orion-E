@@ -1,0 +1,4 @@
+23-12-16 14:58:20 : The recipient address <$e@> is not a valid RFC 5321 address. For more<EOL>information, go to<EOL> https://support.google.com/a/answer/3221692 and review RFC 5321<EOL>specifications. bi1-20020a170902bf0100b001cf594f71f3sm15432987plb.157 - gsmtp<EOL>
+23-12-16 14:59:38 : The recipient address <$e@> is not a valid RFC 5321 address. For more<EOL>information, go to<EOL> https://support.google.com/a/answer/3221692 and review RFC 5321<EOL>specifications. jl13-20020a170903134d00b001d0b410271fsm15469422plb.218 - gsmtp<EOL>
+24-01-04 19:32:38 : Connect timed out.
+24-01-10 11:29:27 : Socket Error # 11001<EOL>Host not found.
